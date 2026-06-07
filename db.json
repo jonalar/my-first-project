@@ -1,0 +1,7 @@
+{
+  "products": [
+    { "id": 1, "name": "基础版", "icon": "🚀", "description": "适合个人开发者", "price": "免费", "details": "包含基础功能，适合个人项目。" },
+    { "id": 2, "name": "专业版", "icon": "💼", "description": "适合团队使用", "price": "¥299/月", "details": "高级数据分析，团队协作工具。" },
+    { "id": 3, "name": "企业版", "icon": "🏢", "description": "全功能支持", "price": "定制报价", "details": "专属客服，定制开发。" }
+  ]
+}
